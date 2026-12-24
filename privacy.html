@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Indigo Invoice</title>
+<meta name="description" content="How Indigo Invoice handles account, subscription, AI and on-device business data.">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+:root{--ink:#171a3a;--muted:#5b6079;--royal:#3b3fd8;--violet:#7c5cff;--bg:#f6f6fb;--card:#fff;--line:#e3e3f0}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+header.site{background:linear-gradient(135deg,#15104a,#3b3fd8 55%,#7c5cff);color:#fff;padding:56px 20px 44px;text-align:center}
+header.site img.logo{width:112px;height:112px;border-radius:26px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+header.site h1{margin:20px 0 8px;font-size:2.3rem;letter-spacing:-.02em}
+header.site p{margin:0 auto;max-width:640px;color:#dcd9ff;font-size:1.08rem}
+main{max-width:860px;margin:0 auto;padding:36px 20px 64px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;margin:0 0 20px;box-shadow:0 6px 24px rgba(23,26,58,.05)}
+h2{margin:0 0 12px;font-size:1.35rem}h3{margin:24px 0 8px;font-size:1.05rem}p,li{color:#2c3050}
+ul{padding-left:1.2em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.grid .card{margin:0}.grid h3{margin-top:0;color:var(--royal)}
+a{color:var(--royal)}nav.pages{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+nav.pages a{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35)}
+nav.pages a:hover{background:rgba(255,255,255,.26)}
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding:0 20px 40px}
+footer a{color:var(--royal)} .small{font-size:.92rem;color:var(--muted)}
+.updated{color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+<header class="site"><img class="logo" src="icon.png" alt="Indigo Invoice app icon"><h1>Indigo Invoice</h1><p><a style="color:#dcd9ff" href="index.html">Home</a> · <a style="color:#dcd9ff" href="privacy.html">Privacy Policy</a> · <a style="color:#dcd9ff" href="terms.html">Terms of Use</a></p></header>
+<main>
+
+<section class="card"><h2>Privacy Policy</h2><p class="updated">Effective date: December 24, 2026</p>
+<p>Indigo Invoice (“the app”) is operated by <strong>Mykola Nesvietaiev</strong>. This policy explains what data the app handles, why, and the choices you have. If anything here is unclear, email <a href="mailto:nesvietaiev@gmail.com">nesvietaiev@gmail.com</a>.</p>
+<h3>The short version</h3>
+<ul><li>Your invoices, estimates, clients, expenses and job records are stored <strong>on your device</strong>, not on our servers.</li>
+<li>We receive your name, email address and profile photo only when you sign in with Apple or Google, and only to run your account.</li>
+<li>We never send your client contact details to AI services. Only content you explicitly submit to an AI feature is sent, to that feature.</li>
+<li>We do not sell personal data and we do not use your data for advertising.</li>
+<li>You can permanently delete your account in the app under <strong>My Account → Delete Account</strong>.</li></ul></section>
+
+<section class="card"><h3>1. Data stored on your device</h3>
+<p>The app stores the business data you create — invoices, estimates, clients, items and services, expenses, time entries, jobs, reminders, recurring invoice schedules, templates and your business profile — in local storage on your device. This data is not uploaded to our servers as part of normal use. You can export it yourself (PDF/CSV reports and a backup file) and import data you choose. Deleting the app, or clearing its storage, deletes this on-device data.</p></section>
+
+<section class="card"><h3>2. Account and sign-in data</h3>
+<p>Signing in is optional for local features. If you sign in with Apple or Google, the sign-in provider gives us your name, email address, profile photo (if any) and a stable account identifier for that sign-in. We use this to identify your account, display your plan and AI credits, enforce usage limits, and let you restore your subscription. Your sign-in tokens are stored securely on your device (iOS Keychain via SecureStore) and are refreshed automatically while you use the app.</p>
+<p>You may link a second sign-in (for example, adding Google to an account created with Apple) to the same account. Linking is done by proving ownership of both sign-ins inside the app. <strong>We never merge accounts automatically because two sign-ins share an email address</strong>, and a sign-in that already has its own separate account, data or subscription cannot be linked.</p>
+<p><strong>Google sign-in data.</strong> When you sign in with Google we request only the <em>openid</em>, email and basic profile scopes. Google user data is used solely to authenticate you, create or link your account, and display your name and email. It is never sold, never used for advertising or marketing, never used to train AI models, and is shared only with the service providers listed below as needed to run sign-in.</p></section>
+
+<section class="card"><h3>3. AI features</h3>
+<p>AI features require sign-in. When you choose to use one, only what you submit for that feature is sent to our backend — for example a project description, a project or receipt photo you select, or a voice recording you make for transcription. <strong>Your client contact details are never sent to AI services.</strong> Our backend passes the submission to AI model providers to produce the result, checks your subscription and credits, and saves the resulting AI estimate draft or project render to your account so you can find it again across devices. AI usage counts and credit balances are recorded against your account.</p>
+<p>AI results are drafts for you to review. Do not submit content you would not want processed by an AI provider, such as passwords or payment card numbers.</p></section>
+
+<section class="card"><h3>4. Subscriptions (RevenueCat and the App Store)</h3>
+<p>Subscriptions are sold and billed by Apple through the App Store. We use RevenueCat to manage subscriptions. RevenueCat receives your account identifier (the same identifier as your Indigo Invoice account when you are signed in, or an anonymous identifier otherwise) and information about your purchases and subscription status from Apple, so the app can tell whether Pro features and AI credits are active. Payment card details are handled by Apple and never reach us. Restoring purchases checks your App Store purchases against your account; if you are signed in, the confirmation screen tells you that restored subscription may be linked to that account.</p></section>
+
+<section class="card"><h3>5. Permissions</h3>
+<p>The app asks for camera access only when you take a photo (for example a receipt or job-site photo), photo library access only when you attach an image or set your business logo, and microphone access only when you record a voice description. You can revoke any of these in your device settings at any time.</p></section>
+
+<section class="card"><h3>6. Sharing</h3>
+<p>We share data only with the processors needed to run the app:</p>
+<ul><li><strong>Apple</strong> — Sign in with Apple and App Store subscriptions.</li>
+<li><strong>Google</strong> — Sign in with Google.</li>
+<li><strong>Rork Auth</strong> — processes sign-in sessions and issues the tokens that prove who you are to our backend.</li>
+<li><strong>RevenueCat</strong> — subscription and entitlement management.</li>
+<li><strong>Our backend hosting and AI model providers</strong> — to process the AI requests you submit and store AI drafts/renders on your account.</li></ul>
+<p>We do not sell personal data, and we do not share it for cross-context behavioural advertising.</p></section>
+
+<section class="card"><h3>7. Retention and account deletion</h3>
+<p>Account data (your sign-in identifiers, linked sign-ins, AI usage and credits, and saved AI drafts and renders) is kept while your account exists. Deleting your account in <strong>My Account → Delete Account</strong> permanently deletes your account, every linked sign-in, your AI credits and history, and the AI estimates and renders saved to it, and ends your sign-in sessions. Deleting your account does not cancel an App Store subscription — cancel that in your Apple account settings before deleting, if you no longer want to be billed. Business records stored only on your device (invoices, clients and estimates on that device) are not deleted by account deletion; remove them in the app or by deleting the app.</p>
+<p>Signing out ends the session on the device and revokes it, but does not delete your account or its data.</p></section>
+
+<section class="card"><h3>8. Security</h3>
+<p>Sign-in tokens are stored in the device’s secure store. Requests to our backend use encrypted connections (HTTPS), and our backend verifies your token on every request before accessing account data.</p></section>
+
+<section class="card"><h3>9. Your choices and rights</h3>
+<p>You can review your account, plan and AI credits any time under <strong>My Account</strong>, sign out, unlink a sign-in, or delete your account. Depending on where you live, you may also have rights to access, correct or delete your personal data and to ask how it is used. Email <a href="mailto:nesvietaiev@gmail.com">nesvietaiev@gmail.com</a> and we will help. California residents: we do not sell or share personal information as those terms are defined by the CCPA/CPRA, and you may request deletion as described above.</p></section>
+
+<section class="card"><h3>10. Children</h3>
+<p>Indigo Invoice is a business tool and is not directed at children under 13. We do not knowingly collect personal data from children under 13.</p></section>
+
+<section class="card"><h3>11. Changes</h3>
+<p>If this policy changes materially we will update this page and its effective date. Continued use of the app after a change means you accept the updated policy.</p></section>
+
+</main>
+<footer>Indigo Invoice · Operated by Mykola Nesvietaiev · Contact: <a href="mailto:nesvietaiev@gmail.com">nesvietaiev@gmail.com</a><br><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></footer>
+</body>
+</html>
